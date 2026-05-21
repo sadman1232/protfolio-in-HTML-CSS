@@ -1,0 +1,118 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eaeaea;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.container{
+    width:1000px;
+    background:white;
+    display:grid;
+    grid-template-columns:40% 60%;
+    overflow:hidden;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* LEFT SIDE */
+
+.left{
+    background:#022a57;
+    color:white;
+    position:relative;
+    padding-bottom:40px;
+}
+
+.profile{
+    width:100%;
+    height:500px;
+    overflow:hidden;
+    border-bottom-right-radius:200px;
+}
+
+.profile img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.left-content{
+    padding:40px;
+}
+
+.left h2{
+    margin-bottom:15px;
+    font-size:28px;
+}
+
+.left h3{
+    margin-top:30px;
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+.left p{
+    line-height:1.7;
+    color:#ddd;
+}
+
+.left ul{
+    margin-left:20px;
+    line-height:2;
+}
+
+/* RIGHT SIDE */
+
+.right{
+    padding:50px;
+}
+
+.name{
+    font-size:70px;
+    color:#022a57;
+    font-weight:bold;
+}
+
+.role{
+    font-size:28px;
+    letter-spacing:3px;
+    margin-bottom:30px;
+}
+
+.section{
+    margin-top:35px;
+}
+
+.section h3{
+    color:#022a57;
+    margin-bottom:15px;
+    font-size:28px;
+    border-bottom:3px solid #022a57;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+.section p{
+    line-height:1.8;
+    color:#444;
+}
+
+.contact div{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.footer{
+    margin-top:40px;
+    font-style:italic;
+    color:#777;
+}
